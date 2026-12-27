@@ -25,4 +25,4 @@ To build a career in Data Analytics by applying analytical and technical skills 
 
 ## 🤝 Connect With Me
 - LinkedIn: linkedin.com/in/harishchandra-patgar-940ba6434    
-- GitHub: Harishchandra102005
+- Email: harishchandra102005@gmail.com
