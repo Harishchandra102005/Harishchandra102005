@@ -24,7 +24,7 @@ I'm a BBA graduate currently pursuing a Data Analyst course. I am passionate abo
 To build a career in Data Analytics by applying analytical and technical skills to solve real-world business problems.
 
 ## 🤝 Connect With Me
-- LinkedIn : linkedin.com/in/harishchandra-patgar-940ba6434  
+- LinkedIn : - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/harishchandra-patgar-940ba6434/)linkedin.com/in/harishchandra-patgar-940ba6434  
 
   
 - Email: harishchandra102005@gmail.com
